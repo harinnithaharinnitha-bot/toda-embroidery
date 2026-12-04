@@ -1,0 +1,496 @@
+.recognition-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: stretch;
+  margin-top: 42px;
+}
+
+.home-hero,
+.shop-hero,
+.craft-hero,
+.about-hero {
+  height: 420px;
+  min-height: 420px;
+}
+
+.home-hero + .intro {
+  padding-top: 48px;
+}
+
+.home-hero + .intro .intro-image {
+  height: 500px;
+  align-self: center;
+}
+
+.home-hero ~ .origin .origin-art {
+  height: 500px;
+  align-self: center;
+}
+
+.home-hero {
+  display: grid;
+  position: relative;
+  grid-template-columns: 1fr;
+  height: 420px;
+  min-height: 420px;
+  max-height: none;
+  padding: 0 5%;
+  background: var(--ivory);
+  color: var(--charcoal);
+}
+
+.home-hero-copy {
+  min-width: 0;
+  width: min(36%, 500px);
+  grid-area: 1 / 1;
+  align-self: center;
+  justify-self: start;
+  position: relative;
+  z-index: 1;
+}
+
+.home-hero h1 {
+  font-size: clamp(46px, calc(9vw - 18px), 110px);
+}
+
+.home-hero-image {
+  width: 64%;
+  height: 140%;
+  min-height: 0;
+  object-fit: contain;
+  object-position: right center;
+  grid-area: 1 / 1;
+  justify-self: end;
+  align-self: center;
+}
+
+.shop-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 0 0 0 4.5%;
+}
+
+.shop-hero,
+.about-hero {
+  background: linear-gradient(90deg, rgba(41, 39, 36, 0.55), rgba(41, 39, 36, 0.05)), var(--beige);
+  color: var(--white);
+}
+
+.about-hero {
+  justify-content: center;
+  text-align: center;
+}
+
+.about-hero > .reveal {
+  width: 100%;
+}
+
+.craft-hero {
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  height: 390px;
+  padding: 0 0 0 9%;
+}
+
+.craft-hero-copy {
+  align-self: center;
+  padding-right: 36px;
+  position: relative;
+  z-index: 1;
+}
+
+.craft-hero-image {
+  height: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.craft-hero-image img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+}
+
+.craft-intro {
+  margin-top: 48px;
+}
+
+.craft-intro .intro-image {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.craft-intro .copy-block {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.story {
+  margin-top: 48px;
+}
+
+.story .intro-image {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.story .copy-block {
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.shop-hero-copy {
+  align-self: center;
+  padding-right: 36px;
+}
+
+.shop-hero h1,
+.craft-hero h1,
+.about-hero h1 {
+  font-size: 70px;
+  line-height: 1.05;
+}
+
+.shop-hero-image {
+  height: 100%;
+  min-width: 0;
+  overflow: hidden;
+}
+
+.shop-hero-image img {
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.recognition-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px;
+  background: #3a3835;
+}
+
+.recognition-copy h3 {
+  font-size: 30px;
+  margin: 0 0 16px;
+}
+
+.recognition-copy p {
+  max-width: 480px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.68);
+  margin-bottom: 0;
+}
+
+.recognition-image {
+  min-height: 440px;
+}
+
+.recognition-image img {
+  height: 100%;
+  min-height: 440px;
+  object-fit: cover;
+}
+
+.process-timeline {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 30px;
+  position: relative;
+}
+
+.process-timeline::before {
+  content: "";
+  position: absolute;
+  top: 9px;
+  left: 12.5%;
+  right: 12.5%;
+  height: 1px;
+  background: var(--maroon);
+}
+
+.process-step {
+  min-width: 0;
+  position: relative;
+  padding-top: 40px;
+}
+
+.process-marker {
+  position: absolute;
+  z-index: 1;
+  top: 1px;
+  left: 50%;
+  width: 18px;
+  height: 18px;
+  border: 1px solid var(--maroon);
+  border-radius: 50%;
+  background: var(--ivory);
+  transform: translateX(-50%);
+}
+
+.process-marker::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 50%;
+  background: var(--maroon);
+}
+
+.process-step img {
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+
+.process-number {
+  margin: 0;
+  color: var(--maroon);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+}
+
+.process-step h3 {
+  color: var(--maroon);
+  font-size: 26px;
+  margin: 10px 0 12px;
+}
+
+.process-step p:last-child {
+  color: #625d56;
+  font-size: 14px;
+  line-height: 1.75;
+  margin-bottom: 0;
+}
+
+.craft-documentary {
+  width: 100%;
+  height: auto;
+  margin-top: 48px;
+  margin-bottom: 96px;
+  padding: 64px 6%;
+  background: var(--charcoal);
+  display: grid;
+  place-items: center;
+}
+
+.documentary-frame {
+  width: min(100%, 1280px);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--charcoal);
+}
+
+.craft-documentary video {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.about-team-banner {
+  line-height: 0;
+}
+
+.about-team-banner img {
+  width: 100%;
+  height: auto;
+}
+
+.values-grid {
+  border-top: 0;
+  gap: 18px;
+}
+
+.values-grid > div,
+.values-grid > div + div {
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  padding: 32px;
+  background: rgba(255, 255, 255, 0.03);
+}
+
+@media (min-width: 900px) {
+  .home-hero {
+    margin-bottom: clamp(0px, calc(20vw - 160px), 84px);
+  }
+}
+
+@media (max-width: 1050px) {
+  .process-timeline {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 42px;
+  }
+
+  .process-timeline::before {
+    display: none;
+  }
+}
+
+@media (max-width: 760px) {
+  .home-hero {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto auto;
+    gap: 20px;
+    padding: 28px 7% 18px;
+  }
+
+  .home-hero + .intro {
+    padding-top: 32px;
+  }
+
+  .home-hero + .intro .intro-image {
+    height: 320px;
+  }
+
+  .home-hero ~ .origin .origin-art {
+    height: 300px;
+  }
+
+  .home-hero-copy {
+    width: 100%;
+    grid-area: 1 / 1;
+  }
+
+  .home-hero-image {
+    grid-area: 2 / 1;
+    height: min(50vw, 220px);
+    width: 100%;
+    align-self: auto;
+  }
+
+  .craft-documentary {
+    margin-top: 32px;
+    margin-bottom: 64px;
+    padding: 32px 4%;
+  }
+
+  .shop-hero {
+    grid-template-columns: 1fr;
+    align-content: center;
+    row-gap: 24px;
+    padding: 32px 0;
+  }
+
+  .craft-hero {
+    grid-template-columns: 1fr;
+    align-content: center;
+    row-gap: 20px;
+    padding: 32px 0;
+  }
+
+  .craft-hero-copy {
+    padding: 0 7%;
+  }
+
+  .craft-hero-image {
+    height: min(65vw, 260px);
+  }
+
+  .craft-hero-image img {
+    object-position: center 60%;
+  }
+
+  .craft-intro {
+    margin-top: 32px;
+  }
+
+  .craft-intro .intro-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .craft-intro .copy-block {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .story {
+    margin-top: 32px;
+  }
+
+  .story .intro-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .story .copy-block {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .shop-hero-copy {
+    padding: 0 20px;
+  }
+
+  .shop-hero h1,
+  .craft-hero h1,
+  .about-hero h1 {
+    font-size: 50px;
+  }
+
+  .shop-hero-image {
+    height: 230px;
+  }
+
+  .home-hero,
+  .shop-hero,
+  .craft-hero,
+  .about-hero {
+    height: 620px;
+    min-height: 620px;
+  }
+
+  .recognition-content {
+    grid-template-columns: 1fr;
+    margin-top: 30px;
+  }
+
+  .recognition-copy {
+    padding: 32px 26px;
+  }
+
+  .recognition-image,
+  .recognition-image img {
+    min-height: 300px;
+  }
+
+  .process-timeline {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .process-timeline::before {
+    display: block;
+    top: 8px;
+    bottom: 8px;
+    left: 8px;
+    right: auto;
+    width: 1px;
+    height: auto;
+  }
+
+  .process-step {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    column-gap: 18px;
+    padding: 0 0 36px;
+  }
+
+  .process-marker {
+    position: relative;
+    grid-column: 1;
+    grid-row: 1 / span 4;
+    top: 0;
+    left: auto;
+    justify-self: center;
+    transform: none;
+  }
+
+  .process-step img,
+  .process-step .process-number,
+  .process-step h3,
+  .process-step p:last-child {
+    grid-column: 2;
+  }
+}
