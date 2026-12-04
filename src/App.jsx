@@ -134,8 +134,8 @@ function Craft() {
     <section className="craft-intro split"><Reveal className="copy-block"><p className="eyebrow">A PRECISE TRADITION</p><h2>Built through counting</h2><p>Toda embroidery is distinguished by embroidery worked into an even woven ground. The maker counts threads rather than drawing a guide onto the fabric, allowing the pattern to emerge through disciplined repetition.</p></Reveal><Reveal className="intro-image image-frame"><img src={craftPrecision} alt="Hands stitching a Toda geometric embroidery motif" /></Reveal></section>
     <section className="craft-documentary" aria-label="Toda embroidery documentary">
       <div className="documentary-frame">
-        <video controls playsInline preload="metadata" poster="/videos/toda-embroidery-poster.jpg" aria-label="Toda embroidery documentary">
-          <source src="/videos/toda-embroidery-documentary.mp4" type="video/mp4" />
+       <video controls playsInline preload="metadata" poster={${import.meta.env.BASE_URL}videos/toda-embroidery-poster.jpg} aria-label="Toda embroidery documentary">
+        <source src={${import.meta.env.BASE_URL}videos/toda-embroidery-documentary.mp4} type="video/mp4" />
           Your browser does not support embedded video.
         </video>
       </div>
