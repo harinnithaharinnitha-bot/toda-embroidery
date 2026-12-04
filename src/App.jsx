@@ -135,7 +135,7 @@ function Craft() {
     <section className="craft-documentary" aria-label="Toda embroidery documentary">
       <div className="documentary-frame">
        <video controls playsInline preload="metadata" poster={${import.meta.env.BASE_URL}videos/toda-embroidery-poster.jpg} aria-label="Toda embroidery documentary">
-        <source src={${import.meta.env.BASE_URL}videos/toda-embroidery-documentary.mp4} type="video/mp4" />
+      <source src={${import.meta.env.BASE_URL}videos/toda-embroidery-documentary.mp4} type="video/mp4" />
           Your browser does not support embedded video.
         </video>
       </div>
