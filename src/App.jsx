@@ -1,7 +1,7 @@
 import React, { useEffect, useMemo, useState } from "react";
 import { products } from "./data/products.js";
 import homeHero from './images/home-hero-collage-transparent.png';
-import aboutOurStoryGroup from "./assets/images/about-story-group-new.jpeg";
+import aboutOurStoryGroup from "./images/about-story-group-new.jpeg";
 import artisanRonakili from "./assets/images/artisan-ronakili.jpeg";
 import artisanSudhaSin from "./assets/images/artisan-sudha-sin.jpeg";
 import artisanBoomadevi from "./assets/images/artisan-boomadevi.jpeg";
