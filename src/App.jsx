@@ -134,10 +134,13 @@ function Craft() {
     <section className="craft-intro split"><Reveal className="copy-block"><p className="eyebrow">A PRECISE TRADITION</p><h2>Built through counting</h2><p>Toda embroidery is distinguished by embroidery worked into an even woven ground. The maker counts threads rather than drawing a guide onto the fabric, allowing the pattern to emerge through disciplined repetition.</p></Reveal><Reveal className="intro-image image-frame"><img src={craftPrecision} alt="Hands stitching a Toda geometric embroidery motif" /></Reveal></section>
     <section className="craft-documentary" aria-label="Toda embroidery documentary">
       <div className="documentary-frame">
-      <video controls playsInline preload="metadata" poster={'${import.meta.env.BASE_URL}videos/toda-embroidery-poster.jpg'} aria-label="Toda embroidery documentary">
-     <source src={'${import.meta.env.BASE_URL}videos/toda-embroidery-documentary.mp4'} type="video/mp4" />
-          Your browser does not support embedded video.
-        </video>
+    <video controls playsInline preload="metadata">
+  <source
+    src="/toda-embroidery/videos/video.mp4"
+    type="video/mp4"
+  />
+  Your browser does not support video.
+</video>
       </div>
     </section>
     <section className="timeline-section"><div className="section-heading"><Reveal><p className="eyebrow">THE PROCESS</p><h2>From cloth to composition</h2></Reveal></div><div className="process-timeline">{steps.map(([title, desc], i) => <article className="process-step" key={title}><span className="process-marker" aria-hidden="true" /><img src={[processYarnPreparation, processGuidelinesMarking, craftPrecision, processFinishing][i]} alt={`${title} in the Toda embroidery process`} /><p className="process-number">STEP {String(i + 1).padStart(2, "0")}</p><h3>{title}</h3><p>{desc}</p></article>)}</div></section>
